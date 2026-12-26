@@ -31,13 +31,17 @@ Therefore, you can use Sudo-for-Windows in Command Prompt as usual and use Mini-
 
 [V0.0.5](https://github.com/BossK73/Mini-WinPs-Sudo/releases/tag/V0.0.5) Use a centralized hash table to store and initialize state and data cache, reduce conditional judgment overhead; add bilingual support for three specific messages; remove the unused array. In previous versions, when a non-administrator user executed `sudo` alone, the script would attempt to elevate a new Windows Terminal; otherwise, it would fall back to powershell.exe. In this version, if the user cancels the operation, the script will no longer attempt to fall back but will exit directly, avoiding unnecessary UAC prompts.
 
+[V0.0.6](https://github.com/BossK73/Mini-WinPs-Sudo/releases/tag/V0.0.6) License changed from the MIT License to the MIT + No Capture License (MITNC-1.1). Versions V0.0.1–V0.0.5 remain available under the MIT License.
+
 ## Reference
 [about_profiles - Microsoft Learn](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_profiles?view=powershell-5.1)
 
 [about_execution_policies - Microsoft Learn](https://learn.microsoft.com/zh-cn/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-5.1)
 
 ## License
-Mini-WinPs-Sudo project is licensed under the MIT License.
+Starting with V0.0.6, the Mini-WinPs-Sudo project is licensed under the [MIT + No Capture License (MITNC-1.1)](LICENSE) (source-available, not an OSI-approved open-source license).
+
+Versions V0.0.1–V0.0.5 remain licensed under the MIT License.
 
 ## AI-assisted Coding
 Certain components and workflows of this project have been or will be assisted by large language models and agents, including but not limited to Gemini 2.5 Flash, GitHub Copilot, Deepseek Reasoner, and Doubao Seed Thinking.

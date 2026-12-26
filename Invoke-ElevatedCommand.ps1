@@ -1,6 +1,8 @@
 ﻿# Mini-WinPs-Sudo
-# Copyright (c) 2025 BossK73
-# Licensed under the MIT License
+# Copyright (c) 2025-2026 BossK73
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Licensed under the MIT + No Capture License (MITNC-1.1); see LICENSE.
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 # https://github.com/BossK73/Mini-WinPs-Sudo
 # 
 # 用于在 Windows 10 与 Windows 11 中以类 Linux 平台 Sudo 体验提升运行单条用户命令的 Windows PowerShell 5.1 脚本。无法在命令提示符中使用。
@@ -17,14 +19,14 @@
 # https://learn.microsoft.com/zh-cn/powershell/module/microsoft.powershell.core/about/about_profiles?view=powershell-5.1
 # https://learn.microsoft.com/zh-cn/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-5.1
 # 
-# V0.0.5
-# 2025年10月3日
-# 使用集中的哈希表储存并初始化状态及数据缓存，减少条件判断次数；为三处特定的消息添加了双语支持；移除Get-SudoAsciiArtScript函数中无用的$processed；非管理员仅执行sudo时，若检测到wt但用户取消了操作，直接退出
+# V0.0.6
+# 2026年12月26日
+# 许可证由 MIT 变更为 MIT + No Capture License (MITNC-1.1)
 
 # Sudo State Cache Hashtable
 if (-not (Get-Variable -Name "SudoState" -Scope Script -ErrorAction SilentlyContinue)) {
     $script:SudoState = @{
-        "SudoCurrentVersion" = "V0.0.5 by BossK73@Github";
+        "SudoCurrentVersion" = "V0.0.6 by BossK73@Github";
         "isSudoCurrentLanguageChecked" = $false;
         "SudoCurrentLanguage" = $null;
         "isSudoRunningAsAdminChecked" = $false;

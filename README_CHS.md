@@ -31,13 +31,17 @@ Mini-WinPs-Sudo 将在 Windows PowerShell 上覆盖同名的 Sudo-for-Windows，
 
 [V0.0.5](https://github.com/BossK73/Mini-WinPs-Sudo/releases/tag/V0.0.5) 使用集中的哈希表储存并初始化状态及数据缓存，减少条件判断开销；为三处特定的消息添加了双语支持；移除无用的数组。先前版本中，非管理员用户仅执行`sudo`时，脚本会尝试提升新的终端，否则回退至powershell.exe。在这个版本，如果用户取消了操作，则不再尝试回退，而是直接退出，以避免不必要的UAC申请。
 
+[V0.0.6](https://github.com/BossK73/Mini-WinPs-Sudo/releases/tag/V0.0.6) 许可证由 MIT 变更为 MIT + No Capture License（MITNC-1.1）；V0.0.1–V0.0.5 仍按 MIT 许可提供。
+
 ## 参考资料
 [about_profiles - Microsoft Learn](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_profiles?view=powershell-5.1)
 
 [about_execution_policies - Microsoft Learn](https://learn.microsoft.com/zh-cn/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-5.1)
 
 ## 许可
-Mini-WinPs-Sudo 采用 MIT 许可。
+自 V0.0.6 起，Mini-WinPs-Sudo 采用 [MIT + No Capture License（MITNC-1.1）](LICENSE)（source-available，非 OSI 开源许可）。
+
+V0.0.1–V0.0.5 仍按 MIT 许可提供。
 
 ## AI 辅助编码说明
 本项目的某些组成代码及工作流程已经或将会由包括但不限于 Gemini 2.5 Flash、Github Copilot、Deepseek Reasoner 及 Doubao Seed Thinking 等大语言模型及 Agent 辅助。
